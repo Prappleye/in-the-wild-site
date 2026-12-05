@@ -23,3 +23,7 @@ footer{background:var(--g);color:#dfe8e3;padding:40px 0;font-size:.92rem}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}footer a{color:#fff;margin-left:18px}
 .page{padding:56px 0;max-width:780px}
 @media(max-width:640px){nav a:not(.keep){display:none}section{padding:52px 0}}
+.legal h1{font-size:clamp(1.9rem,4.5vw,2.6rem);margin:0 0 8px}
+.legal h2{font-size:1.35rem;margin:2.2em 0 .5em}
+.legal p,.legal li{color:var(--ink)}
+.legal ul{padding-left:1.3em}.legal li{margin:.4em 0}
