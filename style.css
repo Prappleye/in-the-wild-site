@@ -27,3 +27,4 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .legal h2{font-size:1.35rem;margin:2.2em 0 .5em}
 .legal p,.legal li{color:var(--ink)}
 .legal ul{padding-left:1.3em}.legal li{margin:.4em 0}
+.brand .logo{width:32px;height:32px;border-radius:8px;display:block}

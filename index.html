@@ -5,6 +5,10 @@
 <title>In the Wild – Meet people through shared experiences</title>
 <meta name="description" content="Stop scrolling, meet people through shared experiences in the real world. In the Wild is an iOS app for discovering local events and meeting the people there.">
 <meta name="theme-color" content="#27453D">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css">
 <style>
 .hero{padding:80px 0 72px;background:linear-gradient(180deg,#eef3f0,#fff)}
@@ -14,21 +18,28 @@
 .ctas{display:flex;gap:12px;flex-wrap:wrap}
 .phone{justify-self:center;width:260px;max-width:100%}
 .steps{counter-reset:s}.step{position:relative}.step .n{font-family:Georgia,serif;font-size:2.4rem;color:var(--or);font-weight:700}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
 .list{list-style:none;padding:0;margin:0}.list li{padding:12px 0 12px 32px;border-bottom:1px solid var(--line);position:relative}
 .list li:before{content:"";position:absolute;left:4px;top:20px;width:12px;height:12px;border-radius:50%;background:var(--sage)}
 details{border-bottom:1px solid var(--line);padding:16px 0}summary{cursor:pointer;font-weight:600;font-size:1.05rem;color:var(--g)}
 details p{color:var(--mut);margin:10px 0 0}
 .cta{background:var(--navy);color:#fff;border-radius:24px;padding:48px;text-align:center}
 .cta h2{color:#fff}.cta p{color:#d8e0ea}.cta .btn{background:var(--or)}
-@media(max-width:800px){.hero .wrap,.split{grid-template-columns:1fr}.phone{width:200px}.cta{padding:32px 20px}}
+.tips{margin-top:48px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:32px}
+.tips h3{margin:0 0 8px;font-size:1.5rem}
+.tips .intro{color:var(--mut);margin:0 0 20px}
+.tips dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px 28px;margin:0}
+.tips dt{font-weight:600;color:var(--g)}
+.tips dd{margin:4px 0 0;color:var(--mut)}
+.tips .foot{margin:24px 0 0;font-size:.95rem;color:var(--mut)}
+@media(max-width:800px){.hero .wrap,.split{grid-template-columns:1fr}.phone{width:200px}.cta{padding:32px 20px}.tips{padding:24px 20px}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
-<a class="brand" href="/"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 14h5l-3 6h12l-3-6h5z" fill="#27453D"/></svg>In the Wild</a>
-<nav aria-label="Main"><a href="#how">How it works</a><a href="#features">Features</a><a href="#hosts">Hosts</a><a href="#safety">Safety</a><a href="#faq">FAQ</a><a class="keep" href="#contact">Contact</a></nav>
+<a class="brand" href="/"><img class="logo" src="/logo.png" width="32" height="32" alt="">In the Wild</a>
+<nav aria-label="Main"><a href="#how">How it works</a><a href="#features">Features</a><a href="#hosts">Hosts</a><a href="#safety">Safety</a><a href="#faq">FAQ</a><a class="keep" href="/support.html">Support</a><a class="keep" href="#contact">Contact</a></nav>
 </div></header>
 <main id="main">
 <section class="hero"><div class="wrap">
@@ -53,46 +64,75 @@ details p{color:var(--mut);margin:10px 0 0}
 <section id="how"><div class="wrap">
 <h2>How it works</h2><p class="lead">Less scrolling. More showing up.</p>
 <div class="grid steps">
-<div class="card step"><div class="n">1</div><h3>Discover</h3><p>Swipe through local events: interested or not interested. Filter by date, time, distance and interests.</p></div>
-<div class="card step"><div class="n">2</div><h3>Show up</h3><p>Go to the event and check in with the host’s passphrase.</p></div>
-<div class="card step"><div class="n">3</div><h3>Connect</h3><p>After meeting in person, connect with fellow attendees and keep the conversation going in chat.</p></div>
+<div class="card step"><div class="n">1</div><h3>Discover</h3><p>Swipe through local events. Swipe right: I’m interested. Swipe left: It’s not for me. Filter by date, time, distance and interests.</p></div>
+<div class="card step"><div class="n">2</div><h3>Show up</h3><p>Go to the event and check in with the host’s passphrase. Add the event to your calendar and open directions in Maps from the event page.</p></div>
+<div class="card step"><div class="n">3</div><h3>Connect</h3><p>After meeting in person, connect with fellow attendees and keep the conversation going in 1:1 chats or group chats with people you’ve met.</p></div>
 </div></div></section>
 
 <section id="features" class="soft"><div class="wrap">
 <h2>Built for real life</h2><p class="lead">Everything in the app points you toward meeting people face to face.</p>
 <div class="grid">
-<div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M9 13l2 2 4-4"/></svg></div><h3>Swipe to discover</h3><p>Mark events interested or not interested with a swipe.</p></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M9 13l2 2 4-4"/></svg></div><h3>Swipe to discover</h3><p>Swipe right: I’m interested. Swipe left: It’s not for me.</p></div>
 <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M7 12h10M10 18h4"/></svg></div><h3>Smart filters</h3><p>Today, this weekend, next week or a custom range; mornings, afternoons or evenings; distance (25 mi by default from your location or ZIP); and interests.</p></div>
 <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div><h3>Passphrase check-in</h3><p>Check in at the event with the host’s passphrase.</p></div>
-<div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H9l-5 4z"/></svg></div><h3>Connect &amp; chat</h3><p>Connect with people you’ve met at events and message them.</p></div>
-<div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div><h3>Interest profiles</h3><p>Show what you’re into. Your first and last name stay private.</p></div>
-<div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 8 3 8H3s3-1 3-8"/><path d="M10 20a2 2 0 0 0 4 0"/></svg></div><h3>Event updates</h3><p>Hear from hosts about the events you’re interested in, including cancellations.</p></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H9l-5 4z"/></svg></div><h3>Connect &amp; chat</h3><p>Connect with people you’ve met at events and message them 1:1, or start a group chat with people you’ve met.</p></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div><h3>Interest profiles</h3><p>Show what you’re into and pick a profile emoji. Other signed-in users see your username (which defaults to your name and can be changed anytime), bio, age, and interests.</p></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 8 3 8H3s3-1 3-8"/><path d="M10 20a2 2 0 0 0 4 0"/></svg></div><h3>Event updates &amp; reminders</h3><p>Hear from hosts about the events you’re interested in, including cancellations. Get a reminder when an event is starting, and a “Were you at…?” reminder to check in afterward.</p></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M15 18a3 3 0 1 0-6 0c0 2 3 4 3 4s3-2 3-4z"/></svg></div><h3>Calendar &amp; Maps links</h3><p>Add an event to Apple Calendar or Google Calendar, and open its location in Apple Maps or Google Maps.</p></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg></div><h3>18+ only</h3><p>In the Wild is for adults. You must be 18 or older to create an account.</p></div>
 </div></div></section>
 
 <section id="hosts"><div class="wrap split">
 <div><h2>For hosts</h2><p class="lead">Have a hike, game night or class in mind? Put it out there.</p><a class="btn" href="#contact">Get early access</a></div>
 <ul class="list">
 <li>Create events with a date, time and location.</li>
+<li>Set up a recurring series every week, every 2 weeks or every month.</li>
+<li>Edit or cancel a single date, or all upcoming dates in a series.</li>
+<li>Tag who an event is for (Singles, Couples, Groups) and add interest tags.</li>
+<li>Set a guest limit, or save an event as a draft and publish it later.</li>
 <li>Share a passphrase so attendees can check in.</li>
 <li>Send event updates to interested people, including cancellation notices.</li>
 <li>Earn ratings from attendees as you host.</li>
 </ul></div></section>
 
-<section id="safety" class="soft"><div class="wrap split">
+<section id="safety" class="soft"><div class="wrap">
+<div class="split">
 <div><h2>Safety &amp; privacy</h2><p class="lead">You decide who you connect with.</p></div>
 <ul class="list">
-<li>Your first and last names are kept private from other users.</li>
+<li><strong>Safety Notice.</strong> Before using the app, you review a Safety Notice, including the Safety Tips below, and agree to the release in <a href="/terms.html#section-5">section 5 of our Terms</a>.</li>
+<li>Other signed-in users see your username (which defaults to your name and can be changed anytime), bio, age, and interests.</li>
 <li>Connections happen after meeting in person at an event.</li>
-<li>Report and block anyone, any time.</li>
-</ul></div></section>
+<li>Report a user, event, message or review, and block anyone, any time.</li>
+<li><strong>Help &amp; Support</strong> in the app explains how to report, block and delete your account. You can also visit our <a href="/support.html">Support page</a> or email <a href="mailto:report@in-the-wild.com">report@in-the-wild.com</a>.</li>
+<li>Delete your account anytime in the app, under Profile, then Delete Account.</li>
+</ul></div>
+<div class="tips" id="safety-tips">
+<h3>Safety Tips</h3>
+<p class="intro">Events are created and run by other users. In the Wild doesn't vet hosts or attendees, and isn't an emergency service. Read the full release in <a href="/terms.html#section-5">section 5 of our Terms</a>.</p>
+<dl>
+<div><dt>Meet in public</dt><dd>Choose well-lit, populated places, especially the first time you meet someone.</dd></div>
+<div><dt>Tell a friend</dt><dd>Let someone you trust know where you're going and when you expect to be back.</dd></div>
+<div><dt>Arrange your own transport</dt><dd>Don't rely on a host or attendee for a ride.</dd></div>
+<div><dt>Trust your instincts and leave</dt><dd>If something feels off, you can leave at any time.</dd></div>
+<div><dt>Keep chats in the app</dt><dd>Don't move the conversation off In the Wild or share personal contact details until you feel comfortable.</dd></div>
+<div><dt>Verify the event details</dt><dd>Check the time, place, and host yourself before you go. In the Wild doesn't verify events or hosts.</dd></div>
+<div><dt>Report problems</dt><dd>Use Report and Block in the app, or email <a href="mailto:report@in-the-wild.com">report@in-the-wild.com</a>. We aim to review reports within 24 hours.</dd></div>
+</dl>
+<p class="foot">These tips are suggestions, not a guarantee of safety. You're responsible for your own safety and choices.</p>
+</div>
+</div></section>
 
 <section id="faq"><div class="wrap" style="max-width:780px">
 <h2>FAQ</h2>
 <details><summary>Where can I get the app?</summary><p>In the Wild is an iOS app currently in beta on TestFlight. It’s coming soon to the App Store. Email us to request a beta invite.</p></details>
+<details><summary>How old do I have to be to use In the Wild?</summary><p>You must be 18 or older to use In the Wild.</p></details>
 <details><summary>How do I find events near me?</summary><p>Discover shows events within 25 miles by default, based on your location or a ZIP code. You can change the distance and filter by date, time and interests.</p></details>
 <details><summary>Why do I need a passphrase?</summary><p>The host shares it at the event, so checking in confirms you were actually there.</p></details>
-<details><summary>Who can see my name?</summary><p>Your first and last names are kept private. Others see your username and profile.</p></details>
+<details><summary>Who can see my name?</summary><p>Other signed-in users see your username (which defaults to your name and can be changed anytime), bio, age, and interests.</p></details>
 <details><summary>What if a host cancels?</summary><p>If you marked the event interested, you’ll get a cancellation message from the host.</p></details>
+<details><summary>How do I report or block someone?</summary><p>In the app, use the ••• menu on a profile, event, chat or review to report or block. In a chat, you can also press and hold a message. Reports are private, and we aim to review reports within 24 hours. See <a href="/support.html#report">Support</a> for step-by-step instructions.</p></details>
+<details><summary>How do I delete my account?</summary><p>You can delete your account anytime in the app: go to Profile, scroll to the bottom, and tap Delete Account. You can also request deletion by emailing <a href="mailto:report@in-the-wild.com">report@in-the-wild.com</a>.</p></details>
+<details><summary>Where can I get help?</summary><p>For help, or to report a safety or support issue, email <a href="mailto:report@in-the-wild.com">report@in-the-wild.com</a> or visit our <a href="/support.html">Support page</a>. We aim to review reports within 24 hours.</p></details>
 </div></section>
 
 <section id="contact"><div class="wrap"><div class="cta">
@@ -101,6 +141,6 @@ details p{color:var(--mut);margin:10px 0 0}
 <a class="btn" href="mailto:parker@in-the-wild.com">parker@in-the-wild.com</a>
 </div></div></section>
 </main>
-<footer><div class="wrap"><div>&copy; 2026 In the Wild, LLC</div><div><a href="/terms.html">Terms of Service</a><a href="/privacy.html">Privacy Policy</a></div></div></footer>
+<footer><div class="wrap"><div>&copy; 2026 In the Wild, LLC</div><div><a href="/support.html">Support</a><a href="/terms.html">Terms of Service</a><a href="/privacy.html">Privacy Policy</a></div></div></footer>
 </body>
 </html>
